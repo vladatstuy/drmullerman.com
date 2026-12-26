@@ -15,8 +15,8 @@ Website of Dr. Maryna Mullerman, DVM.
 
 **In `index.html`:** the page title, the Tbilisi story, the quote and the footer.
 
-**After changing `style.css`, `site.js` or `content.js`:** raise the number in `?v=4` in `index.html`, so browsers load the new files at once. Without that, returning visitors may see the old version for about 10 minutes.
+**After changing `style.css`, `site.js` or `content.js`:** raise the number in `?v=5` in all three `index.html` files, so browsers load the new files at once. Without that, returning visitors may see the old version for about 10 minutes.
 
-**Ukrainian and Russian pages:** `uk/index.html` and `ru/index.html`. Their text is in those files, not in `content.js`, so change the clinic, address, phone or certifications there too. They also use `style.css`, so raise its `?v=` number in all three pages.
+**Ukrainian and Russian pages:** they have the same sections as the English page. Their changing text is in `uk/content.js` and `ru/content.js`, in the same order as the main `content.js`. When you add a job, honor or article, or change the clinic, make the same change in all three. Headings, the Tbilisi story, the quote and the footer are in `uk/index.html` and `ru/index.html`.
 
 **For search engines:** the title and description at the top of each page, the `application/ld+json` block (job, clinic, languages, education; the same facts in all three pages) and `sitemap.xml`. When Dr. Mullerman changes clinics, update the block in all three pages.

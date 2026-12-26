@@ -5,6 +5,7 @@
   const url = s => /^https:\/\//.test(s) ? esc(s) : '#';
   const fill = (id, list, draw) => { $(id).innerHTML = (list || []).map(draw).join(''); };
   const S = SITE, C = S.contact;
+  const W = S.words || { hello: 'Hello Dr. Mullerman,', copy: 'Copy email address', copied: 'Copied', selected: 'Selected, press copy' };
   const arrow = '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#b23c12" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg>';
   fill('intro', S.intro, t => `<p>${esc(t)}</p>`);
   fill('about-text', S.about, t => `<p class="rise">${esc(t)}</p>`);
@@ -16,12 +17,12 @@
   fill('press-list', S.press, p => `<li class="rise"><a href="${url(p.link)}"><span class="when">${esc(p.date)}</span><span><b>${esc(p.title)}</b>${esc(p.source)}</span>${arrow}</a></li>`);
   $('clinic').innerHTML = `${esc(C.clinic)}<br>${esc(C.address)}<br><a href="tel:+1${C.phone.replace(/\D/g, '')}">${esc(C.phone)}</a>`;
   fill('certs', S.certifications, c => `<li class="rise"><img src="${esc(c.logo)}" alt="" loading="lazy"><div><h3>${esc(c.name)}</h3><p>${esc(c.text)}</p><span class="when">${esc(c.by)}</span></div></li>`);
-  const mailto = i => 'mailto:' + C.email + '?subject=' + encodeURIComponent(i.subject) + '&body=' + encodeURIComponent(['Hello Dr. Mullerman,', '', ...i.questions.flatMap(q => [q, ''])].join('\r\n'));
+  const mailto = i => 'mailto:' + C.email + '?subject=' + encodeURIComponent(i.subject) + '&body=' + encodeURIComponent([W.hello, '', ...i.questions.flatMap(q => [q, ''])].join('\r\n'));
   fill('asks', S.invitations, i => `<li class="rise"><h3>${esc(i.name)}</h3><p>${esc(i.text)}</p><a class="btn" href="${esc(mailto(i))}">${esc(i.button)}</a></li>`);
   $('copy').addEventListener('click', async () => {
-    try { await navigator.clipboard.writeText(C.email); $('copy').textContent = 'Copied'; }
-    catch { getSelection().selectAllChildren($('mail')); $('copy').textContent = 'Selected, press copy'; }
-    setTimeout(() => { $('copy').textContent = 'Copy email address'; }, 2500);
+    try { await navigator.clipboard.writeText(C.email); $('copy').textContent = W.copied; }
+    catch { getSelection().selectAllChildren($('mail')); $('copy').textContent = W.selected; }
+    setTimeout(() => { $('copy').textContent = W.copy; }, 2500);
   });
   $('mail').textContent = C.email; $('mail').href = 'mailto:' + C.email;
   $('linkedin').href = C.linkedin;
