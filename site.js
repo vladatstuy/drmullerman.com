@@ -3,7 +3,7 @@
   const $ = id => document.getElementById(id);
   const esc = s => String(s).replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
   const url = s => /^https:\/\//.test(s) ? esc(s) : '#';
-  const fill = (id, list, draw) => { $(id).innerHTML = list.map(draw).join(''); };
+  const fill = (id, list, draw) => { $(id).innerHTML = (list || []).map(draw).join(''); };
   const S = SITE, C = S.contact;
   const arrow = '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#b23c12" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg>';
   fill('intro', S.intro, t => `<p>${esc(t)}</p>`);

@@ -14,3 +14,5 @@ Website of Dr. Maryna Mullerman, DVM.
 **Colors:** the list at the top of `style.css`.
 
 **In `index.html`:** the page title, the Tbilisi story, the quote and the footer.
+
+**After changing `style.css`, `site.js` or `content.js`:** raise the number in `?v=3` in `index.html`, so browsers load the new files at once. Without that, returning visitors may see the old version for about 10 minutes.
