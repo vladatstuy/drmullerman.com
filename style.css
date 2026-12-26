@@ -25,6 +25,10 @@ nav a:hover::after,nav a.on::after{transform:scaleX(1)!important}
 .photo{position:relative}
 .photo::before{content:"";position:absolute;inset:0;background:var(--coral);border-radius:32px;transform:translate(-16px,16px)}
 .photo div{position:relative;overflow:hidden;border-radius:32px}
+.hero .langs{display:flex;gap:24px;margin-top:22px}.langs a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+/* The Ukrainian and Russian pages use Rubik, which covers Cyrillic in headings and text. */
+html:is(:lang(uk),:lang(ru)) :is(body,h1,h2,h3,nav a:first-child){font-family:Rubik,system-ui,sans-serif}
+html:is(:lang(uk),:lang(ru)) h1{font-size:clamp(34px,4.6vw,54px)}
 .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
 .btn{display:inline-flex;align-items:center;min-height:50px;padding:0 24px;border-radius:14px;font-weight:600;text-decoration:none;background:var(--coral);color:var(--deep);border:2px solid var(--coral);transition:transform .25s var(--ease),box-shadow .25s,background .25s,color .25s}
 .btn:hover{transform:translateY(-3px);box-shadow:0 10px 22px #0003}
@@ -57,7 +61,7 @@ blockquote{margin:0;font:600 clamp(27px,3.4vw,42px)/1.2 Gabarito,sans-serif}cite
 .reach{margin-top:48px}.reach .btns{margin-top:0}
 .li{display:inline-flex;align-items:center;gap:12px;min-height:50px;padding:0 22px 0 14px;border-radius:14px;background:#fff;color:var(--ink)!important;font-weight:600;text-decoration:none;transition:transform .25s var(--ease),box-shadow .25s}
 .li:hover{transform:translateY(-3px);box-shadow:0 10px 22px #0002}
-.certs-band{padding-top:0}.certs{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.certs{display:grid;grid-template-columns:1fr 1fr;gap:20px}
 .certs li{display:grid;grid-template-columns:150px 1fr;gap:26px;align-items:center;border:2px solid var(--mist);border-radius:22px;padding:24px}
 .certs p{margin:8px 0;font-size:16px}.certs .when{font-size:15px}
 footer{background:var(--deep);color:#cfe3df;font-size:15px;padding-block:32px!important}footer p{margin:0;max-width:none}
