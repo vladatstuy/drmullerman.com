@@ -7,21 +7,21 @@ const SITE = {
   ],
 
   about: [
-    "Докторка Mullerman виросла в Україні, у дитинстві проводила літо на фермі бабусі й дідуся під Харковом і вже у вісім років знала, що хоче стати ветеринаркою. До США вона приїхала у 2013 році, у 15 років.",
-    "Вона вивчала біологію та літературну творчість в Університеті Стоуні-Брук, працювала у ветеринарних клініках Нью-Йорка і у 2025 році здобула ступінь доктора ветеринарної медицини в Корнелльському університеті.",
+    "Докторка Mullerman виросла в Україні, у дитинстві проводила літо на фермі бабусі й дідуся під Харковом і вже у вісім років знала, що хоче стати ветеринаркою. До США вона переїхала у 2013 році.",
+    "Вона вивчала біологію та літературну творчість в Університеті Стоуні-Брук і здобула ступінь доктора ветеринарної медицини в Корнелльському університеті.",
     "Вона ставиться до пацієнтів зі співчуттям, мислить практично й не втрачає почуття гумору. Для неї важливо, щоб після прийому родина розуміла, що відбувається з улюбленцем, і була впевнена в плані лікування.",
     "Поза клінікою вона розповідає школярам про тварин і громадське здоров'я, пробує нові середземноморські рецепти та ходить на стендап. Персик, кокер-спанієль на фото, приїхав з нею з України ще цуценям."
   ],
 
   facts: [
     { label: "Місце роботи", lines: ["Amor Animal Hospital, Авентура, Флорида"] },
-    { label: "Освіта", lines: ["Доктор ветеринарної медицини (DVM), Корнелльський університет, 2025", "Бакалаврат, Університет Стоуні-Брук, 2019"] },
+    { label: "Освіта", lines: ["Доктор ветеринарної медицини (DVM), Корнелльський університет", "Бакалаврат, Університет Стоуні-Брук"] },
     { label: "Мови", lines: ["Українська", "Російська", "Англійська"] }
   ],
 
   certifications: [
-    { name: "Fear Free Certified Veterinary Professional", text: "Навчена зменшувати страх, тривогу та стрес у тварин під час прийому.", by: "Fear Free, 2025", logo: "/logo-fear-free.png" },
-    { name: "Certified Peaceful Euthanasia Veterinarian", text: "Навчена підтримувати улюбленців та їхні родини наприкінці життя тварини.", by: "Companion Animal Euthanasia Training Academy (CAETA), 2026", logo: "/logo-caeta.png" }
+    { name: "Fear Free Certified Veterinary Professional", text: "Навчена зменшувати страх, тривогу та стрес у тварин під час прийому.", by: "Fear Free", logo: "/logo-fear-free.png" },
+    { name: "Certified Peaceful Euthanasia Veterinarian", text: "Навчена підтримувати улюбленців та їхні родини наприкінці життя тварини.", by: "Companion Animal Euthanasia Training Academy (CAETA)", logo: "/logo-caeta.png" }
   ],
 
   interests: [
@@ -36,17 +36,16 @@ const SITE = {
   ],
 
   experience: [
-    { when: "Серпень 2026 – дотепер", role: "Ветеринарна лікарка, Amor Animal Hospital", text: "Авентура, Флорида" },
-    { when: "Лютий 2026 – дотепер", role: "Ветеринарна лікарка на заміні, Broward County Animal Care", text: "Часткова зайнятість, Південна Флорида" },
-    { when: "Серпень 2025 – серпень 2026", role: "Ветеринарна лікарка, Central Broward Animal Hospital", text: "Плантейшен, Флорида" },
-    { when: "Листопад 2021 – січень 2024", role: "Студентська та викладацька робота, Коледж ветеринарної медицини Корнелльського університету", text: "Студентка-асистентка з дерматології, асистентка викладача з анатомії тварин і вступу до ветеринарної медицини" },
-    { when: "Червень – серпень 2023", role: "Запрошена стажерка, Mayhew", text: "Медицина притулків і хірургія в Тбілісі, Грузія" },
-    { when: "Січень 2020 – червень 2021", role: "Ветеринарна технікиня та асистентка", text: "Prospect Heights Animal Hospital і Sheepshead Bay Veterinary Group, Нью-Йорк" }
+    { when: "Із серпня 2026 року", role: "Ветеринарна лікарка, Amor Animal Hospital", text: "Авентура, Флорида" },
+    { role: "Ветеринарна лікарка на заміні, Broward County Animal Care", text: "Часткова зайнятість, Південна Флорида" },
+    { role: "Ветеринарна лікарка, Central Broward Animal Hospital", text: "Плантейшен, Флорида" },
+    { role: "Студентська та викладацька робота, Коледж ветеринарної медицини Корнелльського університету", text: "Студентка-асистентка з дерматології, асистентка викладача з анатомії тварин і вступу до ветеринарної медицини" },
+    { role: "Запрошена стажерка, Mayhew", text: "Медицина притулків і хірургія в Тбілісі, Грузія" }
   ],
 
   honors: [
-    { name: "SUNY Chancellor's Award for Student Excellence", text: "Нагорода канцлера Університету штату Нью-Йорк, 2025" },
-    { name: "Merck Animal Health Scholarship", text: "Стипендія, 2023–2024" },
+    { name: "SUNY Chancellor's Award for Student Excellence", text: "Нагорода канцлера Університету штату Нью-Йорк" },
+    { name: "Merck Animal Health Scholarship", text: "Стипендія" },
     { name: "Warnick Scholarship", text: "Стипендія, Корнелльський університет" },
     { name: "Expanding Horizons Grant", text: "Грант Корнелльського університету на проєкт у Тбілісі" },
     { name: "Phi Beta Kappa", text: "Почесне товариство, Університет Стоуні-Брук" }
@@ -56,17 +55,17 @@ const SITE = {
     { name: "День відкритих дверей ветеринарного коледжу", text: "Була співголовою щорічного заходу Корнелла, який відвідали понад 7000 людей" },
     { name: "Veterinary Education Club", text: "Президентка клубу, проводила заняття в місцевих школах" },
     { name: "LITERA: Ukrainian Educational Outreach", text: "Співзасновниця. Розмовні онлайн-клуби англійської для українських біженців і фахівців" },
-    { name: "Spectrum of care", text: "Керувала навчальним проєктом, створеним разом із Міським університетом Гонконгу" }
+    { name: "Spectrum of Care", text: "Керувала навчальним проєктом, створеним разом із Міським університетом Гонконгу" }
   ],
 
   press: [
-    { date: "17 серпня 2026", title: "Welcome to Amor Animal Hospital", source: "Amor Animal Hospital в Instagram", link: "https://www.instagram.com/p/DcJ-FEBt7KV/" },
-    { date: "14 травня 2025", title: "Nine students receive SUNY Chancellor's Awards", source: "Cornell Chronicle", link: "https://news.cornell.edu/stories/2025/05/nine-students-receive-suny-chancellors-awards" },
-    { date: "28 серпня 2023", title: "Students in the field: Serving stray dogs in Tbilisi, Georgia", source: "Авторка Maryna Mullerman, Cornell College of Veterinary Medicine", link: "https://vet.cornell.edu/news/20230828/students-field-serving-stray-dogs-tbilisi-georgia" },
-    { date: "23 серпня 2023", title: "Veterinary intern blog: Mayhew in Georgia", source: "Авторка Maryna Mullerman, Mayhew", link: "https://themayhew.org/veterinary-intern-blog_mayhew-in_georgia/" },
-    { date: "15 квітня 2022", title: "First-year Cornell veterinary student looks to raise awareness about Ukraine", source: "dvm360", link: "https://www.dvm360.com/view/first-year-veterinary-student-at-cornell-looks-to-raise-awareness-about-ukraine" },
-    { date: "6 квітня 2022", title: "Talking story with Maryna Mullerman", source: "Інтерв'ю на радіо, All Things Equal, WHCU", link: "https://alumni.cornell.edu/snack-bar/talking-story-with-maryna-mullerman/" },
-    { date: "10 березня 2022", title: "Ukrainian veterinary student looks homeward", source: "Cornell Chronicle", link: "https://news.cornell.edu/stories/2022/03/ukrainian-veterinary-student-looks-homeward" }
+    { title: "Welcome to Amor Animal Hospital", source: "Amor Animal Hospital в Instagram", link: "https://www.instagram.com/p/DcJ-FEBt7KV/" },
+    { title: "Nine Students Receive SUNY Chancellor's Awards", source: "Cornell Chronicle", link: "https://news.cornell.edu/stories/2025/05/nine-students-receive-suny-chancellors-awards" },
+    { title: "Students in the Field: Serving Stray Dogs in Tbilisi, Georgia", source: "Авторка Maryna Mullerman, Cornell College of Veterinary Medicine", link: "https://vet.cornell.edu/news/20230828/students-field-serving-stray-dogs-tbilisi-georgia" },
+    { title: "Veterinary Intern Blog: Mayhew in Georgia", source: "Авторка Maryna Mullerman, Mayhew", link: "https://themayhew.org/veterinary-intern-blog_mayhew-in_georgia/" },
+    { title: "First-Year Cornell Veterinary Student Looks to Raise Awareness About Ukraine", source: "dvm360", link: "https://www.dvm360.com/view/first-year-veterinary-student-at-cornell-looks-to-raise-awareness-about-ukraine" },
+    { title: "Talking Story with Maryna Mullerman", source: "Інтерв'ю на радіо, All Things Equal, WHCU", link: "https://alumni.cornell.edu/snack-bar/talking-story-with-maryna-mullerman/" },
+    { title: "Ukrainian Veterinary Student Looks Homeward", source: "Cornell Chronicle", link: "https://news.cornell.edu/stories/2022/03/ukrainian-veterinary-student-looks-homeward" }
   ],
 
   invitations: [
