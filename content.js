@@ -18,8 +18,12 @@ const SITE = {
   facts: [
     { label: "Current practice", lines: ["Amor Animal Hospital, Aventura, Florida"] },
     { label: "Education", lines: ["Doctor of Veterinary Medicine, Cornell University, 2025", "Undergraduate degree, Stony Brook University, 2019"] },
-    { label: "Certification and training", lines: ["Fear Free Certified", "Peaceful Euthanasia Certification Training, Companion Animal Euthanasia Training Academy"] },
     { label: "Languages", lines: ["English", "Українська (Ukrainian)", "Русский (Russian)"] }
+  ],
+
+  certifications: [
+    { name: "Fear Free Certified Veterinary Professional", text: "Trained to reduce fear, anxiety and stress during veterinary visits.", by: "Fear Free, 2025", logo: "logo-fear-free.png" },
+    { name: "Certified Peaceful Euthanasia Veterinarian", text: "Trained to support pets and families through end-of-life care.", by: "Companion Animal Euthanasia Training Academy (CAETA), 2026", logo: "logo-caeta.png" }
   ],
 
   interests: [
@@ -65,6 +69,19 @@ const SITE = {
     { date: "Apr 15, 2022", title: "First-year Cornell veterinary student looks to raise awareness about Ukraine", source: "dvm360", link: "https://www.dvm360.com/view/first-year-veterinary-student-at-cornell-looks-to-raise-awareness-about-ukraine" },
     { date: "Apr 6, 2022", title: "Talking story with Maryna Mullerman", source: "Radio interview, All Things Equal, WHCU", link: "https://alumni.cornell.edu/snack-bar/talking-story-with-maryna-mullerman/" },
     { date: "Mar 10, 2022", title: "Ukrainian veterinary student looks homeward", source: "Cornell Chronicle", link: "https://news.cornell.edu/stories/2022/03/ukrainian-veterinary-student-looks-homeward" }
+  ],
+
+  /* Each card opens an email to the address below, with this subject and these questions already filled in. */
+  invitations: [
+    { name: "Invite a guest lecture", text: "For veterinary schools, colleges, conferences and community groups. Ask about dermatology, spectrum of care, shelter medicine abroad or the path into veterinary medicine.",
+      button: "Invite her to speak", subject: "Guest lecture invitation",
+      questions: ["Organization:", "Topic and audience:", "Date and location (or online):"] },
+    { name: "Consult on a project", text: "For organizations that want a practicing veterinarian's view on animal health, client education, research or outreach.",
+      button: "Start a project", subject: "Consulting inquiry",
+      questions: ["Organization:", "What the project is about:", "Timeline:"] },
+    { name: "Something else in mind", text: "School visits, interviews, research collaborations and ideas that don't fit a category are welcome too.",
+      button: "Send a note", subject: "Hello from your website",
+      questions: [] }
   ],
 
   contact: {
