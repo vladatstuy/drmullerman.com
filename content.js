@@ -72,10 +72,10 @@ const SITE = {
   ],
 
   questions: [
-    { question: "Is there a Russian speaking vet near Miami?", answer: "Yes. Dr. Maryna Mullerman speaks Russian and sees patients at Amor Animal Hospital in Aventura, between Miami and Fort Lauderdale." },
-    { question: "Is there a Ukrainian speaking veterinarian in South Florida?", answer: "Yes. Dr. Mullerman grew up in Ukraine and speaks Ukrainian, Russian and English. Families can talk with her in whichever of the three they prefer." },
-    { question: "Does Dr. Mullerman see both dogs and cats?", answer: "Yes. She is a small animal veterinarian who cares for dogs and cats, with a special interest in dermatology and internal medicine." },
-    { question: "How do I book an appointment with her?", answer: "Book online or call Amor Animal Hospital at 305-974-5510, and ask for Dr. Mullerman by name. The clinic is at 20305 Biscayne Blvd., Aventura, FL 33180." }
+    { question: "Is There a Russian Speaking Vet Near Miami?", answer: "Yes. Dr. Maryna Mullerman speaks Russian and sees patients at Amor Animal Hospital in Aventura, between Miami and Fort Lauderdale." },
+    { question: "Is There a Ukrainian Speaking Veterinarian in South Florida?", answer: "Yes. Dr. Mullerman grew up in Ukraine and speaks Ukrainian, Russian and English. Families can talk with her in whichever of the three they prefer." },
+    { question: "Does Dr. Mullerman See Both Dogs and Cats?", answer: "Yes. She is a small animal veterinarian who cares for dogs and cats, with a special interest in dermatology and internal medicine." },
+    { question: "How Do I Book an Appointment with Her?", answer: "Book online or call Amor Animal Hospital at 305-974-5510, and ask for Dr. Mullerman by name. The clinic is at 20305 Biscayne Blvd., Aventura, FL 33180." }
   ],
 
   /* Each card opens an email to the address below, with this subject and these questions already filled in. */
