@@ -71,6 +71,13 @@ const SITE = {
     { title: "Ukrainian Veterinary Student Looks Homeward", source: "Cornell Chronicle", link: "https://news.cornell.edu/stories/2022/03/ukrainian-veterinary-student-looks-homeward" }
   ],
 
+  questions: [
+    { question: "Is there a Russian speaking vet near Miami?", answer: "Yes. Dr. Maryna Mullerman speaks Russian and sees patients at Amor Animal Hospital in Aventura, between Miami and Fort Lauderdale." },
+    { question: "Is there a Ukrainian speaking veterinarian in South Florida?", answer: "Yes. Dr. Mullerman grew up in Ukraine and speaks Ukrainian, Russian and English. Families can talk with her in whichever of the three they prefer." },
+    { question: "Does Dr. Mullerman see both dogs and cats?", answer: "Yes. She is a small animal veterinarian who cares for dogs and cats, with a special interest in dermatology and internal medicine." },
+    { question: "How do I book an appointment with her?", answer: "Book online or call Amor Animal Hospital at 305-974-5510, and ask for Dr. Mullerman by name. The clinic is at 20305 Biscayne Blvd., Aventura, FL 33180." }
+  ],
+
   /* Each card opens an email to the address below, with this subject and these questions already filled in. */
   invitations: [
     { name: "Invite as a Guest Lecturer", text: "For veterinary schools, colleges, conferences and community groups. Ask about dermatology, spectrum of care, shelter medicine abroad or the path into veterinary medicine.",
