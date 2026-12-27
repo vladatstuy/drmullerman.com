@@ -7,7 +7,7 @@ const SITE = {
   ],
 
   about: [
-    "Доктор Mullerman выросла в Украине, в детстве проводила лето на ферме бабушки и дедушки под Харьковом и уже в восемь лет знала, что хочет стать ветеринаром. В США она переехала в 2013 году.",
+    "Доктор Муллерман выросла в Украине, в детстве проводила лето на ферме бабушки и дедушки под Харьковом и уже в восемь лет знала, что хочет стать ветеринаром. В США она переехала в 2013 году.",
     "Она изучала биологию и литературное творчество в Университете Стоуни-Брук и получила степень доктора ветеринарной медицины в Корнеллском университете.",
     "Она относится к пациентам с сочувствием, мыслит практично и не теряет чувства юмора. Ей важно, чтобы после приёма семья понимала, что происходит с питомцем, и была уверена в плане лечения.",
     "Вне клиники она рассказывает школьникам о животных и общественном здоровье, пробует новые средиземноморские рецепты и ходит на стендап. Персик, кокер-спаниель на фото, приехал с ней из Украины ещё щенком."
@@ -61,8 +61,8 @@ const SITE = {
   press: [
     { title: "Welcome to Amor Animal Hospital", source: "Amor Animal Hospital в Instagram", link: "https://www.instagram.com/p/DcJ-FEBt7KV/" },
     { title: "Nine Students Receive SUNY Chancellor's Awards", source: "Cornell Chronicle", link: "https://news.cornell.edu/stories/2025/05/nine-students-receive-suny-chancellors-awards" },
-    { title: "Students in the Field: Serving Stray Dogs in Tbilisi, Georgia", source: "Автор Maryna Mullerman, Cornell College of Veterinary Medicine", link: "https://vet.cornell.edu/news/20230828/students-field-serving-stray-dogs-tbilisi-georgia" },
-    { title: "Veterinary Intern Blog: Mayhew in Georgia", source: "Автор Maryna Mullerman, Mayhew", link: "https://themayhew.org/veterinary-intern-blog_mayhew-in_georgia/" },
+    { title: "Students in the Field: Serving Stray Dogs in Tbilisi, Georgia", source: "Автор Марина Муллерман, Cornell College of Veterinary Medicine", link: "https://vet.cornell.edu/news/20230828/students-field-serving-stray-dogs-tbilisi-georgia" },
+    { title: "Veterinary Intern Blog: Mayhew in Georgia", source: "Автор Марина Муллерман, Mayhew", link: "https://themayhew.org/veterinary-intern-blog_mayhew-in_georgia/" },
     { title: "First-Year Cornell Veterinary Student Looks to Raise Awareness About Ukraine", source: "dvm360", link: "https://www.dvm360.com/view/first-year-veterinary-student-at-cornell-looks-to-raise-awareness-about-ukraine" },
     { title: "Talking Story with Maryna Mullerman", source: "Интервью на радио, All Things Equal, WHCU", link: "https://alumni.cornell.edu/snack-bar/talking-story-with-maryna-mullerman/" },
     { title: "Ukrainian Veterinary Student Looks Homeward", source: "Cornell Chronicle", link: "https://news.cornell.edu/stories/2022/03/ukrainian-veterinary-student-looks-homeward" }
@@ -89,5 +89,5 @@ const SITE = {
     booking: "https://www.amorhospital.com/book-appointment/"
   },
 
-  words: { hello: "Здравствуйте, доктор Mullerman!", copy: "Скопировать адрес", copied: "Скопировано", selected: "Выделено, нажмите «Копировать»" }
+  words: { hello: "Здравствуйте, доктор Муллерман!", copy: "Скопировать адрес", copied: "Скопировано", selected: "Выделено, нажмите «Копировать»" }
 };
