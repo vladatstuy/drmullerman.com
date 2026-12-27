@@ -72,7 +72,7 @@ const SITE = {
 
   /* Each card opens an email to the address below, with this subject and these questions already filled in. */
   invitations: [
-    { name: "Invite a Guest Lecture", text: "For veterinary schools, colleges, conferences and community groups. Ask about dermatology, spectrum of care, shelter medicine abroad or the path into veterinary medicine.",
+    { name: "Invite as a Guest Lecturer", text: "For veterinary schools, colleges, conferences and community groups. Ask about dermatology, spectrum of care, shelter medicine abroad or the path into veterinary medicine.",
       button: "Invite Her to Speak", subject: "Guest Lecture Invitation",
       questions: ["Organization:", "Topic and audience:", "Date and location (or online):"] },
     { name: "Consult on a Project", text: "For organizations that want a practicing veterinarian's view on animal health, client education, research or outreach.",
