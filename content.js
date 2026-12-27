@@ -9,7 +9,8 @@ const SITE = {
   ],
 
   about: [
-    "Dr. Mullerman grew up in Ukraine, spent childhood summers on her grandparents' farm near Kharkiv, and knew by the age of eight that she wanted to be a veterinarian. She moved to the United States in 2013.",
+    "Dr. Maryna Mullerman is a Russian and Ukrainian speaking veterinarian in Aventura, Florida, who graduated with honors from Cornell University College of Veterinary Medicine, an Ivy League veterinary school.",
+    "She grew up in Ukraine, spent childhood summers on her grandparents' farm near Kharkiv, and knew by the age of eight that she wanted to be a veterinarian. She moved to the United States in 2013.",
     "She studied biology and creative writing at Stony Brook University and earned her Doctor of Veterinary Medicine from Cornell University.",
     "Her approach is compassionate and practical, with a sense of humor. She wants families to leave an appointment understanding what is happening with their pet and confident in the plan.",
     "Outside the clinic she visits schools to talk about animals and public health, tries new Mediterranean recipes, and goes to live comedy. Persik, the cocker spaniel in the photo, came with her from Ukraine as a puppy."
