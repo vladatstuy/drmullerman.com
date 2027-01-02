@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="820" viewBox="0 0 760 820">
+<defs>
+<!-- Dog: longer print, oval toes close together, claw marks. -->
+<g id="d"><path d="M0-2C9-2 12 8 19 15c7 8 3 19-7 18-5 0-8-3-12-3s-7 3-12 3c-10 1-14-10-7-18C-12 8-9-2 0-2Z"/><ellipse cx="-9" cy="-17" rx="6.5" ry="10.5" transform="rotate(-6 -9 -17)"/><ellipse cx="9" cy="-17" rx="6.5" ry="10.5" transform="rotate(6 9 -17)"/><ellipse cx="-23" cy="-3" rx="6" ry="9.5" transform="rotate(-22 -23 -3)"/><ellipse cx="23" cy="-3" rx="6" ry="9.5" transform="rotate(22 23 -3)"/><path d="M-10.500-30l-3-8 6 7ZM10.500-30l3-8-6 7ZM-28-14l-6-6 9 3ZM28-14l6-6-9 3Z"/></g>
+<!-- Cat: rounder and smaller, wide pad with three lobes, no claw marks. -->
+<g id="c"><path d="M0-3c8 0 11 5 16 11 7 8 3 17-5 17-4 0-5-2-7-2-2 0-2 3-4 3s-2-3-4-3c-2 0-3 2-7 2-8 0-12-9-5-17C-11 2-8-3 0-3Z"/><circle cx="-8" cy="-15" r="6.800"/><circle cx="8" cy="-15" r="6.800"/><circle cx="-21" cy="-4" r="6.200"/><circle cx="21" cy="-4" r="6.200"/></g>
+</defs>
+<use href="#d" transform="translate(92 88) rotate(-24)"/>
+<use href="#c" transform="translate(318 52) rotate(18)"/>
+<use href="#d" transform="translate(560 128) rotate(32) scale(.85)"/>
+<use href="#c" transform="translate(700 268) rotate(-14)"/>
+<use href="#c" transform="translate(204 236) rotate(40) scale(.85)"/>
+<use href="#d" transform="translate(428 300) rotate(-10) scale(1.1)"/>
+<use href="#c" transform="translate(58 388) rotate(-32) scale(1.05)"/>
+<use href="#d" transform="translate(272 470) rotate(22) scale(.9)"/>
+<use href="#c" transform="translate(566 448) rotate(8) scale(.9)"/>
+<use href="#d" transform="translate(694 560) rotate(-36)"/>
+<use href="#d" transform="translate(120 606) rotate(12) scale(1.05)"/>
+<use href="#c" transform="translate(420 636) rotate(-26)"/>
+<use href="#c" transform="translate(250 750) rotate(28) scale(.85)"/>
+<use href="#d" transform="translate(574 742) rotate(20) scale(.9)"/>
+</svg>

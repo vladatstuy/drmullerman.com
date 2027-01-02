@@ -59,6 +59,19 @@ const SITE = {
     { name: "Spectrum of Care", text: "Керувала навчальним проєктом, створеним разом із Міським університетом Гонконгу" }
   ],
 
+  /* Short, word-for-word extracts from five-star Google reviews that name Dr. Mullerman. "…" marks a cut.
+     link opens the full review. Add lang if a review is not in English, for example lang: "es" for Spanish. */
+  reviews: [
+    { name: "Tabitha Barbosa", quote: "She always takes the time to listen to our concerns, explain everything clearly…", link: "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25oTlVXazVSV0ZDY0hseFh6ZDZWVTR5UlcweFkwRRAB!2m1!1s0x0:0x678b184e059e5fbe?hl=en" },
+    { name: "Anzelika Ivleva", quote: "I especially appreciated that she speaks fluent Russian…", link: "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pZeWVreDFXQzFGZHpSd1JFUnRiVFpTZDJOV1JtYxAB!2m1!1s0x0:0x678b184e059e5fbe?hl=en" },
+    { name: "Joan Alvarez", quote: "She took the time to evaluate our puppy thoroughly, answer our questions…", link: "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21WTlUyOXFhMVF4TVVzd2IwSnVXVFpYUWtwclQzYxAB!2m1!1s0x0:0x678b184e059e5fbe?hl=en" },
+    { name: "Anca Barbu", quote: "…the amazing and professional job of dr. Mullerman.", link: "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pCM1ltdFBkV3RoVTJscldrWkdjVmh1ZDFWVVRuYxAB!2m1!1s0x0:0x678b184e059e5fbe?hl=en" },
+    { name: "Marisela Diaz", quote: "Cami, Laura, and Dr Mullerman were very attentive…", link: "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pCTU5HNTBZVkZOUmpjM2VVaGtkalZSVm5rd09VRRAB!2m1!1s0x0:0x678b184e059e5fbe?hl=en" },
+    { name: "Genesis Arbelaez", quote: "They made us feel comfortable and reassured throughout the entire visit.", link: "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25weVMydHFRVFYyZDNGclpFeHVjMmhHTFhkSFEzYxAB!2m1!1s0x0:0x678b184e059e5fbe?hl=en" },
+    { name: "adrianyela lealrios", quote: "…la doc mullermam, Laura y ana, tienen una atención increíble", lang: "es", link: "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25kaFkyUlhlRUYzY1U1NGFEWXlkVGhRUjJ0cVNFRRAB!2m1!1s0x0:0x678b184e059e5fbe?hl=en" },
+    { name: "Diana Arevalo", quote: "Thank you Gabby, Ana and Dr. Mullerman!", link: "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tkeFdFUlRiVWhNYzE5TmJFVTFNR3huUjJzeFZFRRAB!2m1!1s0x0:0x678b184e059e5fbe?hl=en" }
+  ],
+
   press: [
     { title: "Welcome to Amor Animal Hospital", source: "Amor Animal Hospital в Instagram", link: "https://www.instagram.com/p/DcJ-FEBt7KV/" },
     { title: "Nine Students Receive SUNY Chancellor's Awards", source: "Cornell Chronicle", link: "https://news.cornell.edu/stories/2025/05/nine-students-receive-suny-chancellors-awards" },
@@ -90,5 +103,5 @@ const SITE = {
     booking: "https://www.amorhospital.com/book-appointment/"
   },
 
-  words: { hello: "Вітаю, докторко Муллерман!", copy: "Скопіювати адресу", copied: "Скопійовано", selected: "Виділено, натисніть «Копіювати»" }
+  words: { hello: "Вітаю, докторко Муллерман!", copy: "Скопіювати адресу", copied: "Скопійовано", selected: "Виділено, натисніть «Копіювати»", stars: "П’ять зірок із п’яти", full: "Читати весь відгук" }
 };

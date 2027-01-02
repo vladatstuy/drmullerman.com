@@ -20,7 +20,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230e3b3e'/%3E%3Cg fill='%23ff7a4d'%3E%3Cellipse cx='16' cy='21' rx='6' ry='5'/%3E%3Ccircle cx='8' cy='15' r='2.6'/%3E%3Ccircle cx='13' cy='10' r='2.6'/%3E%3Ccircle cx='19' cy='10' r='2.6'/%3E%3Ccircle cx='24' cy='15' r='2.6'/%3E%3C/g%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;600;700&display=swap">
-<link rel="stylesheet" href="/style.css?v=6">
+<link rel="stylesheet" href="/style.css?v=8">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -91,7 +91,7 @@
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<nav aria-label="Меню"><a href="#top">Марина Муллерман</a><a href="#about">Про лікарку</a><a href="#interests">Інтереси</a><a href="#experience">Досвід</a><a href="#press">Преса</a><a href="#contact">Контакти</a><a class="btn book" href="https://www.amorhospital.com/book-appointment/">Записатися на прийом</a><span id="bar"></span></nav>
+<nav aria-label="Меню"><a href="#top">Марина Муллерман</a><a href="#about">Про лікарку</a><a href="#interests">Інтереси</a><a href="#experience">Досвід</a><a href="#press"><span class="wide">Преса та відгуки</span><span class="narrow">Відгуки</span></a><a href="#contact">Контакти</a><a class="btn book" href="https://www.amorhospital.com/book-appointment/">Записатися на прийом</a><span id="bar"></span></nav>
 <header class="band hero teal" id="top">
 <div><h1>Марина Муллерман, DVM</h1><div id="intro"></div>
 <div class="btns"><a class="btn book" href="https://www.amorhospital.com/book-appointment/">Записатися на прийом</a><a class="btn alt" href="#contact">Запросити або обговорити проєкт</a></div>
@@ -117,7 +117,12 @@
 </div>
 <div class="two" style="margin-top:clamp(52px,7vw,96px)"><div><h2 class="rise">Нагороди</h2><ul class="list" id="honors"></ul></div><div><h2 class="rise">Просвітництво та лідерство</h2><ul class="list" id="outreach"></ul></div></div>
 </section>
-<section class="band" id="press"><h2 class="rise">Преса та публікації (англійською)</h2><ul class="press" id="press-list"></ul></section>
+<section class="band" id="press"><h2 class="rise">Преса та відгуки</h2>
+<div class="rev-head rise"><h3 id="reviews-title">Відгуки власників у Google</h3>
+<div class="rev-nav"><button type="button" id="rev-prev" aria-controls="review-track" aria-label="Попередні відгуки"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12H4M11 5l-7 7 7 7"/></svg></button><button type="button" id="rev-next" aria-controls="review-track" aria-label="Наступні відгуки"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></button></div></div>
+<div class="rev-track" id="review-track" role="region" aria-labelledby="reviews-title" tabindex="0"><ul class="reviews" id="review-list"></ul></div>
+<p class="rev-all"><a href="https://www.google.com/maps?cid=7461083931050139582">Усі відгуки про клініку в Google</a></p>
+<h3 class="press-title rise">Преса та публікації (англійською)</h3><ul class="press" id="press-list"></ul></section>
 <section class="band peach" id="contact">
 <div class="two lead"><div class="rise"><h2>Запросіть докторку Муллерман виступити, викладати чи консультувати</h2>
 <p>Вона із задоволенням ділиться знаннями зі студентами, колегами та всіма, кому це цікаво. Оберіть відповідний варіант, і відкриється лист із кількома запитаннями для початку.</p></div>
@@ -134,7 +139,7 @@
 </section>
 </main>
 <footer class="band"><p>© Марина Муллерман (Maryna Mullerman), DVM. Цей сайт не призначений для невідкладних випадків і не надає медичних консультацій. Якщо улюбленцю потрібна термінова допомога, зателефонуйте своєму ветеринару або до найближчої клініки невідкладної допомоги для тварин.</p></footer>
-<script src="/uk/content.js?v=6"></script>
-<script src="/site.js?v=6"></script>
+<script src="/uk/content.js?v=8"></script>
+<script src="/site.js?v=8"></script>
 </body>
 </html>

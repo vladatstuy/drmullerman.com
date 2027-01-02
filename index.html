@@ -20,7 +20,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230e3b3e'/%3E%3Cg fill='%23ff7a4d'%3E%3Cellipse cx='16' cy='21' rx='6' ry='5'/%3E%3Ccircle cx='8' cy='15' r='2.6'/%3E%3Ccircle cx='13' cy='10' r='2.6'/%3E%3Ccircle cx='19' cy='10' r='2.6'/%3E%3Ccircle cx='24' cy='15' r='2.6'/%3E%3C/g%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600&family=Gabarito:wght@600;700&display=swap">
-<link rel="stylesheet" href="style.css?v=6">
+<link rel="stylesheet" href="style.css?v=8">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -91,7 +91,7 @@
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<nav aria-label="Main"><a href="#top">Dr. Maryna Mullerman</a><a href="#about">About</a><a href="#interests">Interests</a><a href="#experience">Experience</a><a href="#press">Press</a><a href="#contact">Contact</a><a class="btn book" href="https://www.amorhospital.com/book-appointment/">Book an Appointment</a><span id="bar"></span></nav>
+<nav aria-label="Main"><a href="#top">Dr. Maryna Mullerman</a><a href="#about">About</a><a href="#interests">Interests</a><a href="#experience">Experience</a><a href="#press"><span class="wide">Press &amp; Reviews</span><span class="narrow">Reviews</span></a><a href="#contact">Contact</a><a class="btn book" href="https://www.amorhospital.com/book-appointment/">Book an Appointment</a><span id="bar"></span></nav>
 <header class="band hero teal" id="top">
 <div><h1>Maryna Mullerman, DVM</h1><div id="intro"></div>
 <div class="btns"><a class="btn book" href="https://www.amorhospital.com/book-appointment/">Book an Appointment</a><a class="btn alt" href="#contact">Invite or Consult</a></div>
@@ -117,7 +117,12 @@
 </div>
 <div class="two" style="margin-top:clamp(52px,7vw,96px)"><div><h2 class="rise">Honors</h2><ul class="list" id="honors"></ul></div><div><h2 class="rise">Outreach and Leadership</h2><ul class="list" id="outreach"></ul></div></div>
 </section>
-<section class="band" id="press"><h2 class="rise">Press and Writing</h2><ul class="press" id="press-list"></ul></section>
+<section class="band" id="press"><h2 class="rise">Press &amp; Reviews</h2>
+<div class="rev-head rise"><h3 id="reviews-title">What Pet Owners Say on Google</h3>
+<div class="rev-nav"><button type="button" id="rev-prev" aria-controls="review-track" aria-label="Previous reviews"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12H4M11 5l-7 7 7 7"/></svg></button><button type="button" id="rev-next" aria-controls="review-track" aria-label="Next reviews"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></button></div></div>
+<div class="rev-track" id="review-track" role="region" aria-labelledby="reviews-title" tabindex="0"><ul class="reviews" id="review-list"></ul></div>
+<p class="rev-all"><a href="https://www.google.com/maps?cid=7461083931050139582">Read All Clinic Reviews on Google</a></p>
+<h3 class="press-title rise">Press and Writing</h3><ul class="press" id="press-list"></ul></section>
 <section class="band peach" id="contact">
 <div class="two lead"><div class="rise"><h2>Invite Dr. Mullerman to Speak, Teach or Consult</h2>
 <p>She enjoys sharing what she knows with students, colleagues and the public. Choose what fits and an email will open with a few questions to get you started.</p></div>
@@ -134,7 +139,7 @@
 </section>
 </main>
 <footer class="band"><p>© Maryna Mullerman, DVM. This site is not for emergencies or medical advice. If your pet needs urgent help, call your veterinarian or the nearest emergency animal hospital.</p></footer>
-<script src="content.js?v=6"></script>
-<script src="site.js?v=6"></script>
+<script src="content.js?v=8"></script>
+<script src="site.js?v=8"></script>
 </body>
 </html>

@@ -10,6 +10,10 @@ p{margin:0 0 1em;max-width:66ch}a{color:var(--coral-dark);text-underline-offset:
 img{display:block;width:100%;height:auto}ul{list-style:none;margin:0;padding:0}figure{margin:0}
 .band{padding-block:clamp(52px,7vw,104px);padding-inline:max(20px,calc((100vw - 1200px)/2))}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,5vw,72px)}
+/* Dog and cat paw prints behind every section. --paw is their color and strength; raise the last number to make them stronger. */
+.band{--paw:#0e3b3e12;position:relative;isolation:isolate}.band.teal{--paw:#ffffff0f}.band.peach{--paw:#b23c1212}
+:is(header,section).band::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:var(--paw);-webkit-mask:url(paws.svg?v=8) 50% 0;mask:url(paws.svg?v=8) 50% 0}
+section.band:nth-of-type(even)::before{-webkit-mask-position:calc(50% + 290px) 410px;mask-position:calc(50% + 290px) 410px}
 .teal{background:var(--teal);color:#fff}.teal a:not(.btn){color:#ffb698}.mist{background:var(--mist)}.peach{background:var(--peach)}
 
 nav{position:sticky;top:0;z-index:5;background:var(--teal);display:flex;align-items:center;gap:0 26px;padding-inline:max(20px,calc((100vw - 1200px)/2));transition:box-shadow .3s}
@@ -19,6 +23,7 @@ nav a:first-child{font:700 20px Gabarito,sans-serif;margin-right:auto}
 nav a:not(:first-child)::after{content:"";position:absolute;left:0;right:0;bottom:14px;height:3px;border-radius:2px;background:var(--coral);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
 nav a:hover::after,nav a.on::after{transform:scaleX(1)!important}
 nav a.btn{min-height:42px;padding:0 18px;border-radius:12px;color:var(--deep);white-space:nowrap}nav a.btn::after{content:none}
+nav .narrow{display:none}
 #bar{position:absolute;left:0;bottom:0;height:3px;width:100%;background:var(--coral);transform:scaleX(0);transform-origin:left}
 
 .hero{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,72px);align-items:center;padding-block:clamp(28px,4vw,56px) clamp(48px,6vw,88px)}
@@ -28,7 +33,7 @@ nav a.btn{min-height:42px;padding:0 18px;border-radius:12px;color:var(--deep);wh
 .photo div{position:relative;overflow:hidden;border-radius:32px}
 .hero .langs{display:flex;gap:24px;margin-top:22px}.langs a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
 /* The Ukrainian and Russian pages use Rubik, which covers Cyrillic in headings and text. */
-html:is(:lang(uk),:lang(ru)) :is(body,h1,h2,h3,nav a:first-child,.press b,blockquote,cite,.mail){font-family:Rubik,system-ui,sans-serif}
+html:is(:lang(uk),:lang(ru)) :is(body,h1,h2,h3,nav a:first-child,.press b,.said p,blockquote,cite,.mail){font-family:Rubik,system-ui,sans-serif}
 html:is(:lang(uk),:lang(ru)) h1{font-size:clamp(34px,4.6vw,54px)}html:is(:lang(uk),:lang(ru)) h2{font-size:clamp(26px,3.3vw,40px)}
 .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
 .btn{display:inline-flex;align-items:center;min-height:50px;padding:0 24px;border-radius:14px;font-weight:600;text-decoration:none;background:var(--coral);color:var(--deep);border:2px solid var(--coral);transition:transform .25s var(--ease),box-shadow .25s,background .25s,color .25s}
@@ -48,6 +53,21 @@ dl{margin:0}dt{font-weight:600;font-size:clamp(20px,1.9vw,24px)}dd{margin:4px 0 
 .pic{align-items:center}.pic figure>div{overflow:hidden;border-radius:24px}figcaption{font-size:14px;margin-top:10px}
 .pic img{transition:transform 1.2s var(--ease)}.pic figure:hover img{transform:scale(1.04)}
 .list li{padding:14px 0;border-top:1px solid #ffffff38}.list b{display:block}.list span{color:#cfe3df}
+.rev-head{display:flex;align-items:center;justify-content:space-between;gap:20px}.rev-head h3,.press-title{font-size:clamp(21px,2vw,25px)}
+.rev-nav{display:flex;gap:10px;flex:none}
+.rev-nav button{display:grid;place-items:center;width:48px;height:48px;padding:0;border:2px solid var(--teal);border-radius:14px;background:var(--teal);color:#fff;cursor:pointer;transition:background .25s,color .25s,border-color .25s}
+.rev-nav button:disabled{background:none;color:#7f9391;border-color:var(--line);cursor:default}
+/* The row runs to both edges of the window, so a cut-off card shows there is more to slide to. */
+.rev-track{--side:max(20px,calc((100vw - 1200px)/2));margin:22px calc(var(--side)*-1) 0;overflow-x:auto;scroll-snap-type:x proximity;scroll-padding-inline:var(--side);scrollbar-width:none}
+.rev-track::-webkit-scrollbar{display:none}.rev-track:focus-visible{outline-offset:-3px}
+.reviews{display:flex;gap:20px;width:max-content;padding:4px var(--side)}
+.reviews li{width:min(380px,78vw);display:flex;flex-direction:column;align-items:flex-start;scroll-snap-align:start}
+.said{position:relative;flex:1;width:100%;background:var(--mist);border-radius:24px;padding:26px 26px 30px;margin-bottom:26px}
+.said::after{content:"";position:absolute;left:28px;top:100%;margin-top:-1px;border:solid transparent;border-width:18px 24px 0 0;border-top-color:var(--mist)}
+.said p{margin:14px 0 0;font:600 23px/1.32 Gabarito,sans-serif}.stars{display:flex;gap:3px;color:var(--coral-dark)}
+.reviews b,.reviews a{margin-left:28px}.reviews a{display:inline-flex;align-items:center;min-height:44px}
+.rev-all{margin:14px 0 0}.rev-all a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+.press-title{margin:clamp(44px,5vw,68px) 0 20px}
 .press a{display:grid;grid-template-columns:1fr 28px;gap:4px 28px;padding:20px 0;border-top:1px solid var(--line);color:inherit;text-decoration:none;transition:padding .35s var(--ease),background .35s}
 .press a:hover{background:var(--mist);padding-inline:18px}.press b{font:600 20px/1.3 Gabarito,sans-serif;display:block}
 .press svg{align-self:center;transition:transform .35s var(--ease)}.press a:hover svg{transform:translateX(6px)}
@@ -84,7 +104,9 @@ footer{background:var(--deep);color:#cfe3df;font-size:15px;padding-block:32px!im
 /* Below this width the menu takes two rows: name and booking button first, sections second. */
 @media(max-width:1080px){nav{flex-wrap:wrap;justify-content:space-between;gap:0 12px;padding-block:8px 0}nav a{font-size:15px;min-height:44px}nav a:not(:first-child)::after{bottom:8px}
 nav::before{content:"";order:-1;flex:0 0 100%}nav a:first-child{order:-3;flex:1 1 0;margin:0;font-size:18px;line-height:1.15}nav a.btn{order:-2;font-size:14px;min-height:40px;padding:0 12px}html{scroll-padding-top:112px}}
-@media(max-width:680px){.hero,.two{grid-template-columns:1fr}
+@media(max-width:680px){:is(header,section).band::before{-webkit-mask-size:560px auto;mask-size:560px auto}.hero,.two{grid-template-columns:1fr}
 .photo{margin-left:12px}.photo::before{transform:translate(-12px,12px)}}
+@media(max-width:560px){nav .wide{display:none}nav .narrow{display:inline}}
 @media(max-width:440px){nav{gap:0 8px}nav a:not(.btn,:first-child){font-size:14px}.certs li{grid-template-columns:1fr}.certs img{width:150px}.int{grid-template-columns:1fr}}
-@media print{.rise,.wipe{opacity:1!important;transform:none!important;clip-path:none!important}}
+@media(max-width:400px){html:lang(uk) nav{gap:0 6px}html:lang(uk) nav a:not(.btn,:first-child){font-size:12.5px}}
+@media print{.band::before{display:none}.reviews{width:auto;flex-wrap:wrap}.rise,.wipe{opacity:1!important;transform:none!important;clip-path:none!important}}

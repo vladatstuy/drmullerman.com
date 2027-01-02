@@ -5,7 +5,7 @@
   const url = s => /^https:\/\//.test(s) ? esc(s) : '#';
   const fill = (id, list, draw) => { $(id).innerHTML = (list || []).map(draw).join(''); };
   const S = SITE, C = S.contact;
-  const W = S.words || { hello: 'Hello Dr. Mullerman,', copy: 'Copy Email Address', copied: 'Copied', selected: 'Selected, press copy' };
+  const W = S.words;
   const arrow = '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#b23c12" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg>';
   fill('intro', S.intro, t => `<p>${esc(t)}</p>`);
   fill('about-text', S.about, t => `<p class="rise">${esc(t)}</p>`);
@@ -14,6 +14,8 @@
   $('jobs').innerHTML = '<i></i>' + S.experience.map(j => `<li class="rise"><h3>${esc(j.role)}</h3><p>${esc(j.text)}</p>${j.when ? `<p class="when">${esc(j.when)}</p>` : ''}</li>`).join('');
   const item = h => `<li class="rise"><b>${esc(h.name)}</b>${h.text ? `<span>${esc(h.text)}</span>` : ''}</li>`;
   fill('honors', S.honors, item); fill('outreach', S.outreach, item);
+  const star = '<svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1.8l3.1 6.5 7.1.9-5.2 4.9 1.3 7.1L12 17.8l-6.3 3.4L7 14.1 1.8 9.2l7.1-.9z"/></svg>';
+  fill('review-list', S.reviews, r => `<li><div class="said"><span class="stars" role="img" aria-label="${esc(W.stars)}">${star.repeat(5)}</span><p lang="${esc(r.lang || 'en')}">${esc(r.quote)}</p></div><b>${esc(r.name)}</b><a href="${url(r.link)}" aria-label="${esc(W.full + ': ' + r.name)}">${esc(W.full)}</a></li>`);
   fill('press-list', S.press, p => `<li class="rise"><a href="${url(p.link)}"><span><b>${esc(p.title)}</b>${esc(p.source)}</span>${arrow}</a></li>`);
   $('clinic').innerHTML = `${esc(C.clinic)}<br>${esc(C.address)}<br><a href="tel:+1${C.phone.replace(/\D/g, '')}">${esc(C.phone)}</a>`;
   fill('certs', S.certifications, c => `<li class="rise"><img src="${esc(c.logo)}" alt="" loading="lazy"><div><h3>${esc(c.name)}</h3><p>${esc(c.text)}</p><span class="when">${esc(c.by)}</span></div></li>`);
@@ -27,6 +29,21 @@
   $('mail').textContent = C.email; $('mail').href = 'mailto:' + C.email;
   $('linkedin').href = C.linkedin;
   document.querySelectorAll('.book').forEach(a => { a.href = C.booking; });
+
+  /* Reviews slide by touch, trackpad, keyboard or the two arrow buttons. They never move on their own. */
+  const track = $('review-track'), prev = $('rev-prev'), next = $('rev-next');
+  const ends = () => {
+    prev.disabled = track.scrollLeft < 4;
+    next.disabled = track.scrollLeft > track.scrollWidth - track.clientWidth - 4;
+  };
+  const slide = way => {
+    const card = $('review-list').children[0];
+    if (!card) return;
+    const step = card.offsetWidth + parseFloat(getComputedStyle($('review-list')).columnGap);
+    track.scrollBy({ left: way * step * Math.max(1, Math.floor(innerWidth / step) - 1), behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+  };
+  prev.addEventListener('click', () => slide(-1)); next.addEventListener('click', () => slide(1));
+  track.addEventListener('scroll', ends, { passive: true }); addEventListener('resize', ends); ends();
 
   /* Interest cards arrive one after another; the hover effect takes over once they have landed. */
   const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
