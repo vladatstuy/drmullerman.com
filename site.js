@@ -7,8 +7,6 @@
   const S = SITE, C = S.contact;
   const W = S.words;
   const arrow = '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#b23c12" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg>';
-  fill('intro', S.intro, t => `<p>${esc(t)}</p>`);
-  fill('about-text', S.about, t => `<p class="rise">${esc(t)}</p>`);
   fill('facts', S.facts, f => `<div class="rise"><dt>${esc(f.label)}</dt><dd>${f.lines.map(esc).join('<br>')}</dd></div>`);
   fill('interest-list', S.interests, i => `<li><h3>${esc(i.name)}</h3><p>${esc(i.text)}</p></li>`);
   $('jobs').innerHTML = '<i></i>' + S.experience.map(j => `<li class="rise"><h3>${esc(j.role)}</h3><p>${esc(j.text)}</p>${j.when ? `<p class="when">${esc(j.when)}</p>` : ''}</li>`).join('');
